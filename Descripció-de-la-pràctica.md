@@ -6,38 +6,6 @@ Vam fer el web scrapping de la web reservoirbirds.com  (de contingut estàtic) s
 
 Tenim per tant dos scrappings en comptes d'un, de manera que respondrem les preguntes específiques que es demanen a la pràctica per cadascun d'ells.
 
-# www.reservorbirds.com
-### 1. Context
-
-
-### 2. Títol
-
-
-### 3. Descripció del dataset
-
-
-### 4. Representació gràfica
-
-
-### 5. Contingut
-
-
-### 6. Agraïments
-
-
-### 7. Inspiració
-
-
-### 8. Llicència
-
-
-### 9. Codi
-
-
-### 10. Publicació del dataset a Zenodo
-
-
-### 11. DOI del dataset a Github
 
 # www.girocleta.cat
 ### 1. Context
