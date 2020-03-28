@@ -41,7 +41,11 @@ Tenim per tant dos scrappings en comptes d'un, de manera que respondrem les preg
 
 # www.girocleta.cat
 ### 1. Context
+La ciutat de Girona té un servei de bicicleta compartida anomenat 'Girocleta'. A la pàgina web del servei es mostra un mapa de la ciutat amb la ubicació de les estacions i la disponibilitat de bicicletes i aparcaments.
 
+La informació recollida en aquesta pràctica correspon a les dades que es mostren a la web en clicar cada estació: nom, adreça, bicicletes lliures i aparcaments lliures. 
+
+Donat que el servei està en ús, les dades variaran en el temps. La pràctica consisteix en elaborar el codi per a fer el web scrapping, però més enllà d'aquesta assignatura es pretén completar el projecte registrant les dades en una base de dades periòdicament, mitjançant l'execució programada de l'script, per tal de poder tenir un històric d'ús del servei.
 
 ### 2. Títol
 
