@@ -60,7 +60,16 @@ Quan es realitzi la programació automatitzada del web scrapping caldrà introdu
 
 
 ### 5. Contingut
+Com hem comentat abans, el dataset recull l'estat de totes les estacions de la Girocleta en el moment en que s'ha executat l'script.
 
+Descripció de cada camp:
+* Estació: _string_ amb el número i nom de l'estació
+* Adreça:  _string_ amb l'adreça de l'estació
+* Bicicletes lliures: enter (quantitat de bicicletes disponibles)
+* Aparcaments lliures: enter (quantitat d'aparcaments disponibles) 
+* Coordenades: _string_ amb el format 'latitud,longitud' de l'estsació
+
+La recollida de les dades s'ha fet 
 
 ### 6. Agraïments
 
