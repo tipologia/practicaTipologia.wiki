@@ -48,10 +48,13 @@ La informació recollida en aquesta pràctica correspon a les dades que es mostr
 Donat que el servei està en ús, les dades variaran en el temps. La pràctica consisteix en elaborar el codi per a fer el web scrapping, però més enllà d'aquesta assignatura es pretén completar el projecte registrant les dades en una base de dades periòdicament, mitjançant l'execució programada de l'script, per tal de poder tenir un històric d'ús del servei.
 
 ### 2. Títol
-
+Girocleta: disponibilitat del servei a cada estació.
 
 ### 3. Descripció del dataset
-
+El dataset obtingut té 21 files, una per cada estació de bicicletes.
+Per cadascuna d'elles es registra el nom de l'estació, l'adreça, la quantitat de bicicletes lliures, el número d'aparcaments lliures i les coordenades geogràfiques de l'estació.
+És per tant un dataset de 21 files i 4 columnes.
+Quan es realitzi la programació automatitzada del web scrapping caldrà introduir una columna que registri el moment de captura de les dades.  
 
 ### 4. Representació gràfica
 
