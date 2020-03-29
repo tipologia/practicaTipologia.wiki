@@ -16,10 +16,10 @@ Quan es realitzi la programació automatitzada del web scrapping caldrà introdu
 
 ### 4. Representació gràfica
 Les dades s'obtenen d'aquest mapa:
-![mapa](https://cloud.amersam.net/index.php/s/1zx1uEHqRpp9OmI)
+![mapa]  (https://cloud.amersam.net/index.php/s/1zx1uEHqRpp9OmI)
 
 El dataset resultant té aquesta estructura:
-![taula](https://cloud.amersam.net/index.php/s/M4ro5cj6NCUxK9fC)
+![taula]  (https://cloud.amersam.net/index.php/s/M4ro5cj6NCUxK9fC)
 
 ### 5. Contingut
 Com hem comentat abans, el dataset recull l'estat de totes les estacions de la Girocleta en el moment en que s'ha executat l'script.
