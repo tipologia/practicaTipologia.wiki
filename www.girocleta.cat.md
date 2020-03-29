@@ -15,6 +15,9 @@ Per cadascuna d'elles es registra el nom de l'estació, l'adreça, la quantitat 
 Quan es realitzi la programació automatitzada del web scrapping caldrà introduir una columna que registri el moment de captura de les dades.  
 
 ### 4. Representació gràfica
+El dataset representa la disponibilitat de bicicletes compartides a les estacions:
+![girocleta ] (https://cloud.amersam.net/index.php/s/apIlEWs0qtxK8Bf)
+
 Les dades s'obtenen d'aquest mapa:
 ![mapa]  (https://cloud.amersam.net/index.php/s/1zx1uEHqRpp9OmI)
 
@@ -34,7 +37,8 @@ Descripció de cada camp:
 La recollida de les dades s'ha fet el 28/3 a les 6h52, però com hem comentat, està pensada per executar-se periòdicament per obtenir un històric de dades.
 
 ### 6. Agraïments
-propietari + cites de recerca i anpalisis anteriors si n'hi ha   _____________________
+El propietari de la web i del servei de la Girocleta és l'Ajuntament de Girona, a qui agraïm la disponibilitat i possibilitat d'accés a les dades.
+Les dades obtingudes pertanyen a les pàgines d'accés públic, prèvies a fer login d'usuari. No s'han trobat a la pàgina condicions d'ús de la informació continguda.
 
 ### 7. Inspiració
 La recollida de les dades de l'estat de les estacions de la Girocleta en un moment donat poden aprofitar-se per a integrar-les en una aplicació mòbil que informi els usuaris sense haver d'entrar al navegador web, guanyant en comoditat i rapidesa d'ús.
