@@ -46,7 +46,7 @@ La recollida de les dades de l'estat de les estacions de la Girocleta en un mome
 Un altre ús interessant és registrar les dades periòdicament, per exemple cada cinc minuts, per poder analitzar amb la informació recollida l'ús del servei: quines estacions es fan servir més, en quins moments, on s'agafen més bicicletes en un moment donat, on se'n deixen més, en quin moment i lloc falten bicicletes o aparcaments, etc.
 
 ### 8. Llicència
-selecció i motiu ___________________
+Aquest projecte es presenta sota la llicència CC0, que equival a no mantenir drets d'autor, facilitant al màxim l'aprofitament de la informació recollida, sigui per usos comercials o no, sense que sigui necessari citar la fonr.
 
 ### 9. Codi
 El codi s'adjunta a l'arxiu 'girocleta scipt2.ipynb' del projecte.
