@@ -15,7 +15,11 @@ Per cadascuna d'elles es registra el nom de l'estació, l'adreça, la quantitat 
 Quan es realitzi la programació automatitzada del web scrapping caldrà introduir una columna que registri el moment de captura de les dades.  
 
 ### 4. Representació gràfica
+Les dades s'obtenen d'aquest mapa:
+![mapa](https://drive.google.com/open?id=1ksmOnDRk3Q4Af9fA77tuwTb08uv7tSA9)
 
+El dataset resultant té aquesta estructura:
+![taula](https://drive.google.com/open?id=19PjRamCc_r-1hqM8ZQIcu3ug7Mo9l8uC)
 
 ### 5. Contingut
 Com hem comentat abans, el dataset recull l'estat de totes les estacions de la Girocleta en el moment en que s'ha executat l'script.
@@ -25,9 +29,9 @@ Descripció de cada camp:
 * Adreça:  _string_ amb l'adreça de l'estació
 * Bicicletes lliures: enter (quantitat de bicicletes disponibles)
 * Aparcaments lliures: enter (quantitat d'aparcaments disponibles) 
-* Coordenades: _string_ amb el format 'latitud,longitud' de l'estsació
+* Coordenades: _string_ amb el format 'latitud,longitud' de l'estació
 
-La recollida de les dades s'ha fet __________________________
+La recollida de les dades s'ha fet el 28/3 a les 6h52, però com hem comentat, està pensada per executar-se periòdicament per obtenir un històric de dades.
 
 ### 6. Agraïments
 propietari + cites de recerca i anpalisis anteriors si n'hi ha   _____________________
