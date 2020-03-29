@@ -16,10 +16,10 @@ Quan es realitzi la programació automatitzada del web scrapping caldrà introdu
 
 ### 4. Representació gràfica
 Les dades s'obtenen d'aquest mapa:
-![mapa](https://drive.google.com/open?id=1ksmOnDRk3Q4Af9fA77tuwTb08uv7tSA9)
+![mapa](https://cloud.amersam.net/index.php/s/1zx1uEHqRpp9OmI)
 
 El dataset resultant té aquesta estructura:
-![taula](https://drive.google.com/open?id=19PjRamCc_r-1hqM8ZQIcu3ug7Mo9l8uC)
+![taula](https://cloud.amersam.net/index.php/s/M4ro5cj6NCUxK9fC)
 
 ### 5. Contingut
 Com hem comentat abans, el dataset recull l'estat de totes les estacions de la Girocleta en el moment en que s'ha executat l'script.
@@ -45,7 +45,7 @@ Un altre ús interessant és registrar les dades periòdicament, per exemple cad
 selecció i motiu ___________________
 
 ### 9. Codi
-
+El codi s'adjunta a l'arxiu 'girocleta scipt2.ipynb' del projecte.
 
 ### 10. Publicació del dataset a Zenodo
 
