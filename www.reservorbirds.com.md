@@ -8,7 +8,7 @@ Observatori d’espècies rares espanyoles.
 Ens interessa quines espècies poc habituals és veuen a Espanya. Molt important la data i el lloc. Amb una base de dades prou important es pot avaluar l’evolució d’espècies on fa cinc anys no s’havia vist mai i ara repeteix 2 anys seguits, com l’espècie còlit del desert (Oenanthe deserti), espècie pròpia de zones desèrtiques del sud del Marroc i Algèria, fa vols migradors a zones del sud de Badajoz i Almeria.
 # 4-	Representació gràfica. Presentar una imatge o esquema que identifiqui el dataset visualment.
 Al gràfic es veu com dues espècies no habituals desèrtiques son les més observades durant el mes de març. 
- 
+![](https://github.com/tipologia/practicaTipologia/blob/master/graph.png) 
 # 5-	Contingut. Explicar els camps que inclou el dataset, el període de temps de les dades i com s'ha recollit.
 Usuaris i observadors d’arreu de l’estat anotes les seves observacions dels ocells a les seves sortides. I quan observen especies que es consideren rares, llavors s’inclou en el llistat objecte de la nostra dataset.
 La dataset es va actualitzant diàriament.
