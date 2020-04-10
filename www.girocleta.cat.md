@@ -52,7 +52,7 @@ Aquest projecte es presenta sota la llicència CC0, que equival a no mantenir dr
 El codi s'adjunta a l'arxiu 'girocleta scipt2.ipynb' del projecte.
 
 ### 10. Publicació del dataset a Zenodo
-
+El dataset està publicat amb el DOI 10.5281/zenodo.3747283
 
 ### 11. DOI del dataset a Github
-
+El dataset està publicat amb el DOI 10.5281/zenodo.3747283
