@@ -31,6 +31,7 @@ Com he comentat abans, l’observació de rareses podria ser un indicador dels c
 ### ii.	Adaptar —Transformar y crear a partir del material
 ## c.	Database released under Open Database License, individual contents under Database Contents License 
 Doncs clarament seria la a. Under CCO; Public Domain License. És una dataset per poder investigar. De fet, un cop parlat amb els propietaris de la web www.reservoirbirds.com i efectivament o encaren amb aquest punt de vista. 
-
-# 10. Dataset. Publicar el dataset en format CSV a Zenodo amb una xicotata descripció. 
+# 9- Codi
+El codi s'adjunta a l'apartat codi del respositori del projecte.
+# 10- Dataset. Publicar el dataset en format CSV a Zenodo amb una xicotata descripció. 
 El dataset està publicat amb el DOI 10.5281/zenodo.3747283
